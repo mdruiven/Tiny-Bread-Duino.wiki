@@ -7,7 +7,9 @@ Assemble and solder the USB breakout.
 
 STEP 2.
 Assemble the circuit as shown below. Work from the top down. The 5 pin header shown below shows the positioning for the USB breakout board. Make your jumpers neat and cut leads to achieve the look shown below. Diodes marked Z are 3.6V zener diodes (2). The diode at the top is a 1N4148 (1).
+
 ![](https://github.com/mdruiven/Tiny-Bread-Duino/blob/master/ATTiny%20on%20breadboard_bb.png)
+
 STEP 3.
 Install the Digispark Windows Driver. Load the Digistump AVR Boards by Digistump using the Boards Manager in Arduino. Select “Digispark (default-16.5 Mhz)” board in Arduino. Do not plug your board into the computer.
 
